@@ -22,7 +22,7 @@
       },
       "assets": {
         "game_icon": "https://nte.perfectworld.com/favicon.ico",
-        "game_background": "https://nte.perfectworld.com/en/images/main260402/slide5.jpg",
+        "game_background": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/nte_global/3de61843db66.png",
         "game_live_background": ""
       },
       "game": {
@@ -5517,7 +5517,7 @@
   },
   "assets": {
     "game_icon": "https://nte.perfectworld.com/favicon.ico",
-    "game_background": "https://nte.perfectworld.com/en/images/main260402/slide5.jpg",
+    "game_background": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/nte_global/3de61843db66.png",
     "game_live_background": ""
   },
   "telemetry_hosts": [],
