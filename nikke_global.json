@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "display_name": "GODDESS OF VICTORY: NIKKE (Global)",
+  "biz": "nikke_global",
+  "latest_version": "launcher",
+  "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "GODDESS OF VICTORY: NIKKE (Global)",
+        "version": "launcher",
+        "download_mode": "DOWNLOAD_MODE_MULTIFILE",
+        "game_hash": "",
+        "index_file": "",
+        "res_list_url": "",
+        "diff_list_url": {
+          "game": "",
+          "en_us": "",
+          "zh_cn": "",
+          "ja_jp": "",
+          "ko_kr": ""
+        }
+      },
+      "assets": {
+        "game_icon": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/nikke_global/icon.png",
+        "game_background": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/nikke_global/background.jpg",
+        "game_cover": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/nikke_global/cover.jpg",
+        "game_live_background": ""
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://nikke-en.com/nikkeminiloader.exe",
+            "compressed_size": "10506408",
+            "decompressed_size": "10506408",
+            "file_hash": "16fe9fab9eaf8087d9b574884f90e6d7",
+            "file_path": "installer/nikkeminiloader.exe",
+            "region_code": ""
+          }
+        ],
+        "diff": []
+      },
+      "audio": {
+        "full": [],
+        "diff": []
+      }
+    }
+  ],
+  "paths": {
+    "audio_pkg_res_dir": "",
+    "installer_filename": "installer/nikkeminiloader.exe",
+    "exe_filename": "NIKKE/Launcher/nikke_launcher.exe",
+    "installation_dir": "",
+    "screenshot_dir": "",
+    "screenshot_dir_relative_to": "game_dir"
+  },
+  "assets": {
+    "game_icon": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/nikke_global/icon.png",
+    "game_background": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/nikke_global/background.jpg",
+    "game_cover": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/nikke_global/cover.jpg",
+    "game_live_background": ""
+  },
+  "telemetry_hosts": [],
+  "extra": {
+    "fps_unlock_options": [],
+    "graphics_api_options": {
+      "default": "",
+      "options": [
+        {
+          "value": "",
+          "name": ""
+        }
+      ]
+    },
+    "switches": {
+      "fps_unlocker": false,
+      "jadeite": false,
+      "xxmi": false,
+      "graphics_api": false
+    },
+    "compat_overrides": {
+      "install_to_prefix": false,
+      "disable_protonfixes": false,
+      "protonfixes_id": "umu-nikke",
+      "protonfixes_store": "none",
+      "stub_wintrust": false,
+      "block_first_req": false,
+      "proton_compat_config": [
+        "noxalia"
+      ],
+      "override_runner": {
+        "linux": {
+          "enabled": true,
+          "runner_version": "11.0-20-proton-dw"
+        },
+        "macos": {
+          "enabled": false,
+          "runner_version": ""
+        }
+      },
+      "min_runner_versions": [
+        "11.0-20-proton-dw"
+      ],
+      "winetricks_verbs": []
+    },
+    "steam_import_config": {
+      "enabled": false,
+      "steam_appid_txt": "",
+      "steam_api_dll": ""
+    },
+    "preload": {}
+  }
+}
