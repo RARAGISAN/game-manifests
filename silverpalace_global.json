@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "display_name": "Silver Palace (Global)",
+  "biz": "silverpalace_global",
+  "latest_version": "launcher",
+  "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "Silver Palace (Global)",
+        "version": "launcher",
+        "download_mode": "DOWNLOAD_MODE_MULTIFILE",
+        "game_hash": "",
+        "index_file": "",
+        "res_list_url": "",
+        "diff_list_url": {
+          "game": "",
+          "en_us": "",
+          "zh_cn": "",
+          "ja_jp": "",
+          "ko_kr": ""
+        }
+      },
+      "assets": {
+        "game_icon": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/silverpalace_global/icon.png",
+        "game_background": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/silverpalace_global/background.jpg",
+        "game_cover": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/silverpalace_global/cover.jpg",
+        "game_live_background": ""
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://p7m2vn8h.elementagames.com/lch/9fd4/43bb7281f969496b/cJSm2O2c/SilverPalace_1.2.8_2345.exe",
+            "compressed_size": "244465464",
+            "decompressed_size": "244465464",
+            "file_hash": "86c95a10aebd2a51791dd364fcdab352",
+            "file_path": "installer/SilverPalace_1.2.8_2345.exe",
+            "region_code": ""
+          }
+        ],
+        "diff": []
+      },
+      "audio": {
+        "full": [],
+        "diff": []
+      }
+    }
+  ],
+  "paths": {
+    "audio_pkg_res_dir": "",
+    "installer_filename": "installer/SilverPalace_1.2.8_2345.exe",
+    "exe_filename": "Program Files/SilverPalaceLauncherGlobal/Launcher.exe",
+    "installation_dir": "",
+    "screenshot_dir": "",
+    "screenshot_dir_relative_to": "game_dir"
+  },
+  "assets": {
+    "game_icon": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/silverpalace_global/icon.png",
+    "game_background": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/silverpalace_global/background.jpg",
+    "game_cover": "https://raw.githubusercontent.com/RARAGISAN/game-manifests/main/images/silverpalace_global/cover.jpg",
+    "game_live_background": ""
+  },
+  "telemetry_hosts": [],
+  "extra": {
+    "fps_unlock_options": [],
+    "graphics_api_options": {
+      "default": "",
+      "options": [
+        {
+          "value": "",
+          "name": ""
+        }
+      ]
+    },
+    "switches": {
+      "fps_unlocker": false,
+      "jadeite": false,
+      "xxmi": false,
+      "graphics_api": false
+    },
+    "compat_overrides": {
+      "install_to_prefix": false,
+      "disable_protonfixes": false,
+      "protonfixes_id": "",
+      "protonfixes_store": "",
+      "stub_wintrust": false,
+      "block_first_req": false,
+      "proton_compat_config": [
+        "gamedrive"
+      ],
+      "override_runner": {
+        "linux": {
+          "enabled": true,
+          "runner_version": "11.0-20-proton-dw"
+        },
+        "macos": {
+          "enabled": false,
+          "runner_version": ""
+        }
+      },
+      "min_runner_versions": [
+        "11.0-20-proton-dw"
+      ],
+      "winetricks_verbs": []
+    },
+    "steam_import_config": {
+      "enabled": false,
+      "steam_appid_txt": "",
+      "steam_api_dll": ""
+    },
+    "preload": {}
+  }
+}
